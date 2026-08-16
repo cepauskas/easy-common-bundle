@@ -27,7 +27,7 @@
         "symfony/http-kernel": "^6.4.12 || ^7.0",
         "symfony/serializer": "^6.4.12 || ^7.0",
         "symfony/validator": "^6.4.12 || ^7.0",
-        "easycorp/easyadmin-bundle": "^4.10",
+        "easycorp/easyadmin-bundle": "^5.0",
         "gedmo/doctrine-extensions": "^3.21"
     },
     "autoload": {
