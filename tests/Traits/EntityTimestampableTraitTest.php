@@ -7,7 +7,7 @@ use Adeliom\EasyCommonBundle\Tests\Util\SerializerGroupsAccessor;
 use Gedmo\Mapping\Annotation\Timestampable;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\TestCase;
-use Symfony\Component\Serializer\Annotation\Groups;
+use Symfony\Component\Serializer\Attribute\Groups;
 
 #[CoversClass(EntityTimestampableTrait::class)]
 final class EntityTimestampableTraitTest extends TestCase
