@@ -6,7 +6,7 @@ use Adeliom\EasyCommonBundle\Traits\EntityPublishableTrait;
 use Adeliom\EasyCommonBundle\Tests\Util\SerializerGroupsAccessor;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\TestCase;
-use Symfony\Component\Serializer\Annotation\Groups;
+use Symfony\Component\Serializer\Attribute\Groups;
 
 #[CoversClass(EntityPublishableTrait::class)]
 final class EntityPublishableTraitTest extends TestCase

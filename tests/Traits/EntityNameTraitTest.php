@@ -6,7 +6,7 @@ use Adeliom\EasyCommonBundle\Traits\EntityNameTrait;
 use Adeliom\EasyCommonBundle\Tests\Util\SerializerGroupsAccessor;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\TestCase;
-use Symfony\Component\Serializer\Annotation\Groups;
+use Symfony\Component\Serializer\Attribute\Groups;
 
 #[CoversClass(EntityNameTrait::class)]
 final class EntityNameTraitTest extends TestCase

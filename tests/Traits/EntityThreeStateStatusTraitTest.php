@@ -10,7 +10,7 @@ use Adeliom\EasyCommonBundle\Tests\Util\SerializerGroupsAccessor;
 use Doctrine\ORM\Mapping\Column;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\TestCase;
-use Symfony\Component\Serializer\Annotation\Groups;
+use Symfony\Component\Serializer\Attribute\Groups;
 use Symfony\Component\Validator\Constraints\NotBlank;
 
 #[CoversClass(EntityThreeStateStatusTrait::class)]
